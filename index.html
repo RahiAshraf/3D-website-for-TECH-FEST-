@@ -1,0 +1,775 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Techfest IIT Bombay — Beyond Tomorrow</title>
+<meta name="description" content="Concept website for Techfest, IIT Bombay — Beyond Tomorrow: Engineering the Future of Humanity.">
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&family=Inter:wght@300..700&family=JetBrains+Mono:wght@300..600&display=swap" rel="stylesheet">
+
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+<!-- Loader -->
+<div class="loader" id="loader">
+  <div class="loader-core">
+    <div class="loader-ring"></div>
+    <div class="loader-ring"></div>
+    <div class="loader-ring"></div>
+    <span class="loader-m   ark">TF</span>
+  </div>
+  <div class="loader-text"><span id="loaderPercent">0</span>%</div>
+  <div class="loader-caption">CALIBRATING THE FUTURE INTERFACE</div>
+</div>
+
+<!-- Persistent 3D background -->
+<canvas id="bg-canvas"></canvas>
+<div class="grain"></div>
+
+
+<!-- Navbar -->
+<header class="navbar" id="navbar">
+  <a href="#hero" class="nav-logo">
+    <span class="logo-node"></span>
+    TECHFEST <em>IITB</em>
+  </a>
+  <nav class="nav-links">
+    <a href="#about" data-magnetic>About</a>
+    <a href="#universe" data-magnetic>Domains</a>
+    <a href="#competitions" data-magnetic>Compete</a>
+    <a href="#experience" data-magnetic>Core</a>
+    <a href="#timeline" data-magnetic>Schedule</a>
+    <a href="#events" data-magnetic>Events</a>
+    <a href="#mission" data-magnetic>Mission</a>
+    <a href="#problems" data-magnetic>Problems</a>
+    <a href="#ai-guide" data-magnetic>AI Guide</a>
+    <a href="#speakers" data-magnetic>Speakers</a>
+    <a href="#gallery" data-magnetic>Gallery</a>
+  </nav>
+  <a href="#register" class="nav-cta" data-magnetic>Register</a>
+  <button class="hamburger" id="hamburger" aria-label="Open menu">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<!-- Mobile menu -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#about">About</a>
+  <a href="#universe">Domains</a>
+  <a href="#competitions">Compete</a>
+  <a href="#experience">Core</a>
+  <a href="#timeline">Schedule</a>
+  <a href="#speakers">Speakers</a>
+  <a href="#gallery">Gallery</a>
+  <a href="#register" class="mobile-cta">Register Now</a>
+</div>
+
+<main id="smooth-wrapper">
+<div id="smooth-content">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="hero">
+    <div class="hero-grid-floor"></div>
+    <canvas id="hero-canvas"></canvas>
+
+    <div class="hero-content">
+      <p class="eyebrow" data-reveal><span class="eyebrow-dot"></span>IIT BOMBAY · NATIONAL SCIENCE &amp; TECHNOLOGY FESTIVAL</p>
+      
+        <h1 class="hero-title">
+        <span>TECHFEST</span>
+        <br>
+        <span class="title-outline">IIT BOMBAY</span>
+        </h1>
+
+        <p class="hero-subtitle">
+        Asia’s Largest Science and Technology Festival
+        </p>
+
+      <div class="hero-actions" data-reveal>
+        <a href="#universe" class="btn btn-primary" data-magnetic>
+          <span>Explore the Future</span><i class="fa-solid fa-arrow-right-long"></i>
+        </a>
+        <a href="#register" class="btn btn-ghost" data-magnetic>
+          <span>Register Now</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="hero-stats" data-reveal>
+      <div class="stat">
+        <span class="stat-num" data-count="175000">0</span><span class="stat-suffix">+</span>
+        <span class="stat-label">Footfall</span>
+      </div>
+      <div class="stat">
+        <span class="stat-num" data-count="2500">0</span><span class="stat-suffix">+</span>
+        <span class="stat-label">Colleges</span>
+      </div>
+      <div class="stat">
+        <span class="stat-num" data-count="15">0</span><span class="stat-suffix">+</span>
+        <span class="stat-label">Countries</span>
+      </div>
+      <div class="stat">
+        <span class="stat-num" data-count="200">0</span><span class="stat-suffix">+</span>
+        <span class="stat-label">Events</span>
+      </div>
+    </div>
+
+    <div class="scroll-cue">
+      <span>SCROLL</span>
+      <div class="scroll-line"><i></i></div>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="about" id="about">
+    <div class="section-inner">
+      <p class="section-tag" data-reveal><i class="fa-solid fa-diagram-project"></i> 01 / ABOUT TECHFEST</p>
+      <h2 class="section-title" data-reveal>A collision point between<br><span class="grad-text">imagination</span> and <span class="grad-text">engineering.</span></h2>
+      <p class="about-lead" data-reveal>
+        Techfest is not just an event. It is a collision point between imagination, engineering, and the future
+        India is building — a national gathering of scientists, engineers, founders, and dreamers converging at
+        IIT Bombay to prototype what comes next.
+      </p>
+      <div class="about-grid">
+        <div class="about-card" data-reveal>
+          <i class="fa-solid fa-flask"></i>
+          <h3>Exhibitions</h3>
+          <p>Live demonstrations of frontier technology, from autonomous machines to interplanetary hardware.</p>
+        </div>
+        <div class="about-card" data-reveal>
+          <i class="fa-solid fa-trophy"></i>
+          <h3>Competitions</h3>
+          <p>National-level arenas where the sharpest minds in the country are tested against the clock.</p>
+        </div>
+        <div class="about-card" data-reveal>
+          <i class="fa-solid fa-chalkboard-user"></i>
+          <h3>Workshops</h3>
+          <p>Hands-on sessions led by researchers and builders shaping the next decade of technology.</p>
+        </div>
+        <div class="about-card" data-reveal>
+          <i class="fa-solid fa-tower-observation"></i>
+          <h3>Ideas</h3>
+          <p>Talks and showcases built around one question — what does humanity engineer next.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============ EVENTS ============ -->
+
+  <section class="events" id="events">
+  <div class="section-inner">
+    <p class="section-tag" data-reveal>
+      <i class="fa-solid fa-calendar-days"></i> EVENTS
+    </p>
+
+    <h2 class="section-title" data-reveal>
+      Explore every <span class="grad-text">Techfest arena.</span>
+    </h2>
+
+    <div class="event-tabs" data-reveal>
+      <button class="event-tab active" data-filter="all">All</button>
+      <button class="event-tab" data-filter="competition">Competitions</button>
+      <button class="event-tab" data-filter="workshop">Workshops</button>
+      <button class="event-tab" data-filter="exhibition">Exhibitions</button>
+      <button class="event-tab" data-filter="lecture">Lectures</button>
+      <button class="event-tab" data-filter="experience">Experience</button>
+      
+    </div>
+
+    <div class="events-grid" data-reveal>
+      <div class="event-card" data-category="competition">
+        <i class="fa-solid fa-code"></i>
+        <span>Competition</span>
+        <h3>Hackathon</h3>
+        <p>Build a real solution in 36 hours.</p>
+      </div>
+
+      <div class="event-card" data-category="competition">
+        <i class="fa-solid fa-robot"></i>
+        <span>Competition</span>
+        <h3>Robowars</h3>
+        <p>Engineer bots for the ultimate battle arena.</p>
+      </div>
+
+      <div class="event-card" data-category="competition">
+        <i class="fa-solid fa-shield-halved"></i>
+        <span>Competition</span>
+        <h3>Cybersecurity CTF</h3>
+        <p>Capture flags, break puzzles, defend systems.</p>
+      </div>
+
+      <div class="event-card" data-category="competition">
+        <i class="fa-solid fa-brain"></i>
+        <span>Competition</span>
+        <h3>AI / ML Challenge</h3>
+        <p>Train models on real-world datasets.</p>
+      </div>
+
+      <div class="event-card" data-category="workshop">
+        <i class="fa-solid fa-microchip"></i>
+        <span>Workshop</span>
+        <h3>IoT & Embedded Systems</h3>
+        <p>Build connected hardware prototypes.</p>
+      </div>
+
+      <div class="event-card" data-category="workshop">
+        <i class="fa-solid fa-cloud"></i>
+        <span>Workshop</span>
+        <h3>Cloud & DevOps</h3>
+        <p>Learn deployment, containers, and automation.</p>
+      </div>
+
+      <div class="event-card" data-category="workshop">
+        <i class="fa-solid fa-drone"></i>
+        <span>Workshop</span>
+        <h3>Drone Building</h3>
+        <p>Understand flight systems and drone assembly.</p>
+      </div>
+
+      <div class="event-card" data-category="exhibition">
+        <i class="fa-solid fa-satellite"></i>
+        <span>Exhibition</span>
+        <h3>Space Tech Pavilion</h3>
+        <p>Explore satellites, rockets, and aerospace systems.</p>
+      </div>
+
+      <div class="event-card" data-category="exhibition">
+        <i class="fa-solid fa-car-side"></i>
+        <span>Exhibition</span>
+        <h3>Future Mobility</h3>
+        <p>EVs, autonomous vehicles, and smart transport.</p>
+      </div>
+
+      <div class="event-card" data-category="lecture">
+        <i class="fa-solid fa-microphone-lines"></i>
+        <span>Lecture</span>
+        <h3>AI & Future Computing</h3>
+        <p>Talks from researchers and technology leaders.</p>
+      </div>
+
+      <div class="event-card" data-category="lecture">
+        <i class="fa-solid fa-rocket"></i>
+        <span>Lecture</span>
+        <h3>Space Exploration</h3>
+        <p>Ideas shaping the next generation of exploration.</p>
+      </div>
+
+      <div class="event-card" data-category="experience">
+        <i class="fa-solid fa-vr-cardboard"></i>
+        <span>Experience</span>
+        <h3>VR Arena</h3>
+        <p>Immersive virtual reality experience zone.</p>
+      </div>
+
+      <div class="event-card" data-category="experience">
+        <i class="fa-solid fa-gamepad"></i>
+        <span>Experience</span>
+        <h3>Gaming & Esports</h3>
+        <p>Competitive gaming and simulation battles.</p>
+      </div>
+
+      <div class="event-card" data-category="experience">
+        <i class="fa-solid fa-circle-nodes"></i>
+        <span>Experience</span>
+        <h3>Hologram Zone</h3>
+        <p>Interactive holographic future-tech showcase.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <!-- ============ INNOVATION UNIVERSE ============ -->
+  <section class="universe" id="universe">
+    <div class="section-inner">
+      <p class="section-tag" data-reveal><i class="fa-solid fa-atom"></i> 02 / INNOVATION UNIVERSE</p>
+      <h2 class="section-title" data-reveal>Eight domains. <span class="grad-text">One future.</span></h2>
+
+      <div class="universe-grid">
+        <div class="uni-card" data-tilt data-reveal>
+          <i class="fa-solid fa-brain"></i>
+          <h3>Artificial Intelligence</h3>
+          <p>Models, agents, and systems that learn, reason, and act.</p>
+        </div>
+        <div class="uni-card" data-tilt data-reveal>
+          <i class="fa-solid fa-robot"></i>
+          <h3>Robotics</h3>
+          <p>Machines built to move, sense, and collaborate with humans.</p>
+        </div>
+        <div class="uni-card" data-tilt data-reveal>
+          <i class="fa-solid fa-satellite"></i>
+          <h3>Space Technology</h3>
+          <p>Propulsion, satellites, and the hardware of exploration.</p>
+        </div>
+        <div class="uni-card" data-tilt data-reveal>
+          <i class="fa-solid fa-shield-halved"></i>
+          <h3>Cybersecurity</h3>
+          <p>Defending the digital infrastructure a nation runs on.</p>
+        </div>
+        <div class="uni-card" data-tilt data-reveal>
+          <i class="fa-solid fa-leaf"></i>
+          <h3>Sustainable Engineering</h3>
+          <p>Clean energy and systems engineered for planetary limits.</p>
+        </div>
+        <div class="uni-card" data-tilt data-reveal>
+          <i class="fa-solid fa-wave-square"></i>
+          <h3>Quantum Computing</h3>
+          <p>Computation built on the strange rules of physics.</p>
+        </div>
+        <div class="uni-card" data-tilt data-reveal>
+          <i class="fa-solid fa-rocket"></i>
+          <h3>Startup Innovation</h3>
+          <p>Founders turning frontier research into working products.</p>
+        </div>
+        <div class="uni-card" data-tilt data-reveal>
+          <i class="fa-solid fa-hand-holding-heart"></i>
+          <h3>Human-Machine Collaboration</h3>
+          <p>Interfaces where human intent and machine intelligence meet.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ NATIONAL COMPETITIONS ============ -->
+  <section class="competitions" id="competitions">
+    <div class="section-inner">
+      <p class="section-tag" data-reveal><i class="fa-solid fa-bolt"></i> 03 / NATIONAL COMPETITIONS</p>
+      <h2 class="section-title" data-reveal>Enter the <span class="grad-text">arena.</span></h2>
+
+      <div class="comp-list">
+        <div class="comp-row" data-reveal>
+          <span class="comp-index">01</span>
+          <span class="comp-name">Hackathon</span>
+          <span class="comp-desc">36 hours. One problem statement. Zero sleep.</span>
+          <i class="fa-solid fa-arrow-up-right comp-arrow"></i>
+        </div>
+        <div class="comp-row" data-reveal>
+          <span class="comp-index">02</span>
+          <span class="comp-name">Robotics Championship</span>
+          <span class="comp-desc">Autonomous and manual bots battle for the podium.</span>
+          <i class="fa-solid fa-arrow-up-right comp-arrow"></i>
+        </div>
+        <div class="comp-row" data-reveal>
+          <span class="comp-index">03</span>
+          <span class="comp-name">AI / ML Challenge</span>
+          <span class="comp-desc">Real datasets, real deadlines, real-world models.</span>
+          <i class="fa-solid fa-arrow-up-right comp-arrow"></i>
+        </div>
+        <div class="comp-row" data-reveal>
+          <span class="comp-index">04</span>
+          <span class="comp-name">Cybersecurity War Room</span>
+          <span class="comp-desc">Capture the flag against India's sharpest red teams.</span>
+          <i class="fa-solid fa-arrow-up-right comp-arrow"></i>
+        </div>
+        <div class="comp-row" data-reveal>
+          <span class="comp-index">05</span>
+          <span class="comp-name">Drone Racing</span>
+          <span class="comp-desc">First-person velocity through a live obstacle course.</span>
+          <i class="fa-solid fa-arrow-up-right comp-arrow"></i>
+        </div>
+        <div class="comp-row" data-reveal>
+          <span class="comp-index">06</span>
+          <span class="comp-name">Coding Arena</span>
+          <span class="comp-desc">Competitive programming under national spotlight.</span>
+          <i class="fa-solid fa-arrow-up-right comp-arrow"></i>
+        </div>
+        <div class="comp-row" data-reveal>
+          <span class="comp-index">07</span>
+          <span class="comp-name">Startup Pitch Battle</span>
+          <span class="comp-desc">Eight minutes to convince a room of investors.</span>
+          <i class="fa-solid fa-arrow-up-right comp-arrow"></i>
+        </div>
+        <div class="comp-row" data-reveal>
+          <span class="comp-index">08</span>
+          <span class="comp-name">Tech Design Challenge</span>
+          <span class="comp-desc">Engineering elegant solutions to blunt constraints.</span>
+          <i class="fa-solid fa-arrow-up-right comp-arrow"></i>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 3D EXPERIENCE ZONE ============ -->
+  <section class="experience" id="experience">
+    <canvas id="core-canvas"></canvas>
+    <div class="experience-overlay">
+      <p class="section-tag light" data-reveal><i class="fa-solid fa-circle-nodes"></i> 04 / THE NEURAL CORE</p>
+      <h2 class="section-title light" data-reveal>Move your cursor.<br><span class="grad-text">Wake the core.</span></h2>
+      <p class="experience-copy" data-reveal>
+        A live holographic intelligence, rendered in your browser. Every node represents a discipline;
+        every connection, a collaboration. Scroll to bring it into focus — drag to explore its architecture.
+      </p>
+    </div>
+  </section>
+
+  <!-- ============ TIMELINE ============ -->
+  <section class="timeline" id="timeline">
+    <div class="section-inner">
+      <p class="section-tag" data-reveal><i class="fa-solid fa-timeline"></i> 05 / THREE-DAY SCHEDULE</p>
+      <h2 class="section-title" data-reveal>The countdown to <span class="grad-text">tomorrow.</span></h2>
+
+      <div class="timeline-track">
+        <div class="timeline-line"><div class="timeline-fill" id="timelineFill"></div></div>
+
+        <div class="timeline-item" data-reveal>
+          <div class="timeline-marker">DAY 01</div>
+          <div class="timeline-card">
+            <h3>Inauguration</h3>
+            <p>Opening ceremony, campus-wide exhibitions, and the first wave of hands-on workshops.</p>
+          </div>
+        </div>
+        <div class="timeline-item" data-reveal>
+          <div class="timeline-marker">DAY 02</div>
+          <div class="timeline-card">
+            <h3>Competition &amp; Showcases</h3>
+            <p>National competitions run in parallel with speaker sessions and live tech demonstrations.</p>
+          </div>
+        </div>
+        <div class="timeline-item" data-reveal>
+          <div class="timeline-marker">DAY 03</div>
+          <div class="timeline-card">
+            <h3>Finals &amp; Future Showcase</h3>
+            <p>Grand finals, the award ceremony, and a showcase of what's engineered next.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ VISIONARY SPEAKERS ============ -->
+  <section class="speakers" id="speakers">
+    <div class="section-inner">
+      <p class="section-tag" data-reveal><i class="fa-solid fa-microphone-lines"></i> 06 / VISIONARY SPEAKERS</p>
+      <h2 class="section-title" data-reveal>Voices building the <span class="grad-text">next decade.</span></h2>
+
+      <div class="speaker-grid">
+        <div class="speaker-card" data-reveal>
+          <div class="speaker-avatar"><i class="fa-solid fa-user-astronaut"></i></div>
+          <h3>Dr. Arjun Mehta</h3><span>AI Researcher</span>
+        </div>
+        <div class="speaker-card" data-reveal>
+          <div class="speaker-avatar"><i class="fa-solid fa-user-tie"></i></div>
+          <h3>Nisha Kapoor</h3><span>Startup Founder</span>
+        </div>
+        <div class="speaker-card" data-reveal>
+          <div class="speaker-avatar"><i class="fa-solid fa-user-gear"></i></div>
+          <h3>Dr. Rohan Iyer</h3><span>Space Scientist</span>
+        </div>
+        <div class="speaker-card" data-reveal>
+          <div class="speaker-avatar"><i class="fa-solid fa-user-ninja"></i></div>
+          <h3>Vikram Rao</h3><span>Robotics Engineer</span>
+        </div>
+        <div class="speaker-card" data-reveal>
+          <div class="speaker-avatar"><i class="fa-solid fa-user-shield"></i></div>
+          <h3>Ananya Sharma</h3><span>Cybersecurity Expert</span>
+        </div>
+        <div class="speaker-card" data-reveal>
+          <div class="speaker-avatar"><i class="fa-solid fa-user-graduate"></i></div>
+          <h3>Karan Verma</h3><span>Industry Leader</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ EXHIBITION ARENA ============ -->
+  <section class="exhibition" id="exhibition">
+    <div class="section-inner">
+      <p class="section-tag" data-reveal><i class="fa-solid fa-vr-cardboard"></i> 07 / EXHIBITION ARENA</p>
+      <h2 class="section-title" data-reveal>Walk through the <span class="grad-text">future.</span></h2>
+
+      <div class="exhibit-grid">
+        <div class="exhibit-card" data-reveal>
+          <i class="fa-solid fa-robot"></i>
+          <h3>Robotics Expo</h3>
+        </div>
+        <div class="exhibit-card" data-reveal>
+          <i class="fa-solid fa-microchip"></i>
+          <h3>AI Lab</h3>
+        </div>
+        <div class="exhibit-card" data-reveal>
+          <i class="fa-solid fa-satellite-dish"></i>
+          <h3>Space Tech Pavilion</h3>
+        </div>
+        <div class="exhibit-card" data-reveal>
+          <i class="fa-solid fa-charging-station"></i>
+          <h3>EV &amp; Sustainability Zone</h3>
+        </div>
+        <div class="exhibit-card" data-reveal>
+          <i class="fa-solid fa-lightbulb"></i>
+          <h3>Startup Innovation Dome</h3>
+        </div>
+        <div class="exhibit-card" data-reveal>
+          <i class="fa-solid fa-car-side"></i>
+          <h3>Future Mobility Showcase</h3>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ MISSION CONTROL ============ -->
+<section class="mission-control" id="mission">
+  <div class="section-inner">
+    <p class="section-tag" data-reveal>
+      <i class="fa-solid fa-satellite"></i> MISSION CONTROL
+    </p>
+    <h2 class="section-title" data-reveal>
+      Live from the <span class="grad-text">innovation command center.</span>
+    </h2>
+
+    <div class="countdown-box" data-reveal>
+      <div><span id="days">00</span><small>Days</small></div>
+      <div><span id="hours">00</span><small>Hours</small></div>
+      <div><span id="minutes">00</span><small>Minutes</small></div>
+      <div><span id="seconds">00</span><small>Seconds</small></div>
+    </div>
+
+    <div class="mission-grid">
+      <div class="mission-card" data-reveal>
+        <i class="fa-solid fa-users"></i>
+        <h3>1,75,000+</h3>
+        <p>Expected Footfall</p>
+      </div>
+      <div class="mission-card" data-reveal>
+        <i class="fa-solid fa-building-columns"></i>
+        <h3>2,500+</h3>
+        <p>Colleges Connected</p>
+      </div>
+      <div class="mission-card" data-reveal>
+        <i class="fa-solid fa-globe"></i>
+        <h3>15+</h3>
+        <p>Countries Participating</p>
+      </div>
+      <div class="mission-card" data-reveal>
+        <i class="fa-solid fa-bolt"></i>
+        <h3>200+</h3>
+        <p>Events & Experiences</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FUTURE PROBLEM STATEMENTS ============ -->
+<section class="problems" id="problems">
+  <div class="section-inner">
+    <p class="section-tag" data-reveal>
+      <i class="fa-solid fa-lightbulb"></i> FUTURE PROBLEM STATEMENTS
+    </p>
+    <h2 class="section-title" data-reveal>
+      Problems worth <span class="grad-text">engineering for.</span>
+    </h2>
+
+    <div class="problem-grid">
+      <div class="problem-card" data-reveal>
+        <h3>AI for Bharat</h3>
+        <p>Can AI understand India’s languages, villages, and real-world problems?</p>
+      </div>
+      <div class="problem-card" data-reveal>
+        <h3>Climate Tech</h3>
+        <p>Can engineering reduce damage before disasters become irreversible?</p>
+      </div>
+      <div class="problem-card" data-reveal>
+        <h3>Cyber Defence</h3>
+        <p>Who protects a nation when the battlefield becomes digital?</p>
+      </div>
+      <div class="problem-card" data-reveal>
+        <h3>Smart Mobility</h3>
+        <p>How should India move when cities become intelligent systems?</p>
+      </div>
+      <div class="problem-card" data-reveal>
+        <h3>Space Systems</h3>
+        <p>What happens when young engineers start building beyond Earth?</p>
+      </div>
+      <div class="problem-card" data-reveal>
+        <h3>HealthTech</h3>
+        <p>Can technology make quality healthcare accessible to every citizen?</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ AI ASSISTANT PANEL ============ -->
+<section class="ai-guide" id="ai-guide">
+  <div class="section-inner narrow">
+    <p class="section-tag" data-reveal>
+      <i class="fa-solid fa-brain"></i> AI EVENT GUIDE
+    </p>
+    <h2 class="section-title" data-reveal>
+      Let the system suggest your <span class="grad-text">Techfest path.</span>
+    </h2>
+
+    <div class="ai-panel" data-reveal>
+      <div class="ai-head">
+        <i class="fa-solid fa-robot"></i>
+        <span>Techfest AI Navigator</span>
+      </div>
+
+      <p id="aiReply">Choose your interest and I will suggest a Techfest arena.</p>
+
+      <div class="ai-buttons">
+        <button onclick="suggestEvent('coding')">Coding</button>
+        <button onclick="suggestEvent('robotics')">Robotics</button>
+        <button onclick="suggestEvent('ai')">AI</button>
+        <button onclick="suggestEvent('startup')">Startup</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FINAL IMPACT ============ -->
+<section class="impact-final">
+  <div class="section-inner narrow">
+    <h2 class="section-title" data-reveal>
+      The future is not predicted. <span class="grad-text">It is engineered.</span>
+    </h2>
+    <p class="impact-text" data-reveal>
+      At Techfest IIT Bombay, thousands of young minds do not wait for tomorrow — they build it.
+    </p>
+    <a href="#register" class="btn btn-primary" data-magnetic>
+      <span>Enter the Future</span><i class="fa-solid fa-arrow-right-long"></i>
+    </a>
+  </div>
+</section>
+
+
+  <!-- ============ GALLERY ============ -->
+  <section class="gallery" id="gallery">
+    <div class="section-inner">
+      <p class="section-tag" data-reveal><i class="fa-solid fa-images"></i> 08 / GALLERY</p>
+      <h2 class="section-title" data-reveal>Moments from the <span class="grad-text">frontier.</span></h2>
+    </div>
+    <div class="gallery-track" id="galleryTrack">
+      <div class="gallery-item"><i class="fa-solid fa-robot"></i></div>
+      <div class="gallery-item"><i class="fa-solid fa-rocket"></i></div>
+      <div class="gallery-item"><i class="fa-solid fa-microchip"></i></div>
+      <div class="gallery-item"><i class="fa-solid fa-satellite"></i></div>
+      <div class="gallery-item"><i class="fa-solid fa-drone"></i></div>
+      <div class="gallery-item"><i class="fa-solid fa-brain"></i></div>
+      <div class="gallery-item"><i class="fa-solid fa-shield-halved"></i></div>
+      <div class="gallery-item"><i class="fa-solid fa-atom"></i></div>
+    </div>
+  </section>
+
+  <!-- ============ SPONSORS ============ -->
+  <section class="sponsors" id="sponsors">
+    <div class="section-inner">
+      <p class="section-tag" data-reveal><i class="fa-solid fa-handshake"></i> 09 / POWERED BY</p>
+    </div>
+    <div class="sponsor-strip">
+      <div class="sponsor-track">
+        <span>ALPHA CORP</span><span>NIMBUS AI</span><span>VELOCITY LABS</span><span>ORBITAL DYNAMICS</span><span>QUANTA SYSTEMS</span><span>HELIX ENERGY</span>
+        <span>ALPHA CORP</span><span>NIMBUS AI</span><span>VELOCITY LABS</span><span>ORBITAL DYNAMICS</span><span>QUANTA SYSTEMS</span><span>HELIX ENERGY</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ REGISTRATION ============ -->
+  <section class="register" id="register">
+    <div class="section-inner narrow">
+      <p class="section-tag" data-reveal><i class="fa-solid fa-user-plus"></i> 10 / JOIN THE FESTIVAL</p>
+      <h2 class="section-title" data-reveal>Secure your <span class="grad-text">place.</span></h2>
+
+      <form class="reg-form" id="regForm" data-reveal>
+        <div class="form-row">
+          <div class="form-field">
+            <label for="fname">Name</label>
+            <input type="text" id="fname" name="name" required placeholder="Your full name">
+          </div>
+          <div class="form-field">
+            <label for="femail">Email</label>
+            <input type="email" id="femail" name="email" required placeholder="you@college.edu">
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-field">
+            <label for="fcollege">College</label>
+            <input type="text" id="fcollege" name="college" required placeholder="Your institution">
+          </div>
+          <div class="form-field">
+            <label for="finterest">Event Interest</label>
+            <select id="finterest" name="interest" required>
+              <option value="" disabled selected>Select an event</option>
+              <option>Hackathon</option>
+              <option>Robotics Championship</option>
+              <option>AI / ML Challenge</option>
+              <option>Cybersecurity War Room</option>
+              <option>Drone Racing</option>
+              <option>Coding Arena</option>
+              <option>Startup Pitch Battle</option>
+              <option>Tech Design Challenge</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-field">
+          <label for="fmessage">Message</label>
+          <textarea id="fmessage" name="message" rows="4" placeholder="Tell us what brings you to Techfest"></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary btn-submit" data-magnetic>
+          <span>Confirm Registration</span><i class="fa-solid fa-arrow-right-long"></i>
+        </button>
+      </form>
+
+      <div class="reg-success" id="regSuccess">
+        <i class="fa-solid fa-circle-check"></i>
+        <h3>You're on the manifest.</h3>
+        <p>A confirmation has been queued to your inbox. Beyond tomorrow starts with you.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="section-inner">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#hero" class="nav-logo"><span class="logo-node"></span>TECHFEST <em>IITB</em></a>
+          <p>India's national science &amp; technology festival, hosted at IIT Bombay.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+            <a href="#" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <a href="#about">About</a>
+          <a href="#competitions">Competitions</a>
+          <a href="#events">Events</a>
+          <a href="#timeline">Schedule</a>
+           <a href="#gallery">Gallery</a>
+          <a href="#register">Register</a>
+        </div>
+        <div class="footer-contact">
+          <h4>Contact</h4>
+          <p>IIT Bombay, Powai<br>Mumbai, Maharashtra 400076</p>
+          <p>techfest@sample.com</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Techfest IIT Bombay</p>
+        <p class="footer-disclaimer">Concept website created for design submission.</p>
+      </div>
+    </div>
+  </footer>
+
+</div>
+</main>
+
+<!-- Scripts -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
